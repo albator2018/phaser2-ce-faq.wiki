@@ -3,3 +3,8 @@
 ### How to use a state ?
 
 ### How to load a Tiled Map Editor layer ?
+
+### How to deploy a Phaser CE game on heroku ?
+Please take a look at this repo https://github.com/albator2018/GitHubGameOff2017
+1. https://github.com/albator2018/GitHubGameOff2017/blob/master/package.json
+2. https://github.com/albator2018/GitHubGameOff2017/blob/master/app.js
