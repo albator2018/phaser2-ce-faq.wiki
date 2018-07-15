@@ -5,7 +5,8 @@
 ### How to load a Tiled Map Editor layer ?
 
 ### How to deploy a Phaser CE game on heroku ?
-Please take a look at this repo https://github.com/albator2018/GitHubGameOff2017
+Please take a look at this repo https://github.com/albator2018/GitHubGameOff2017 before going ahead, and you're supposed to have an account in heroku.com ofc
+
 1. check your package.json https://github.com/albator2018/GitHubGameOff2017/blob/master/package.json
 2. check your app.js https://github.com/albator2018/GitHubGameOff2017/blob/master/app.js
 
